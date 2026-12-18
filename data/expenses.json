@@ -96,5 +96,12 @@
     "amount": 850,
     "category": "Bills",
     "date": "2026-09-01"
+  },
+  {
+    "id": "ddb9b2cc-7297-4458-8d11-3a81c2c9e637",
+    "title": "Electric",
+    "amount": 100,
+    "category": "Bills",
+    "date": "2026-10-27"
   }
 ]
